@@ -39,3 +39,22 @@ fabric.train_consciousness(training_data)
 
 
     
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `BIRDS EYE VIEW`
+2. `CORE  IMPLEMENTATION FILES/src/sg_quantum_neuromorphic/__init__.py`
+3. `CORE  IMPLEMENTATION FILES/src/sg_quantum_neuromorphic/core/quantum_processing_unit.py`
+4. `CORE  IMPLEMENTATION FILES/src/sg_quantum_neuromorphic/core/neuromorphic_cognitive_core.py`
+5. `CORE  IMPLEMENTATION FILES/src/sg_quantum_neuromorphic/core/distributed_intelligence_fabric.py`
+6. `CORE  IMPLEMENTATION FILES/src/sg_quantum_neuromorphic/algorithms/quantum_neuromorphic_algorithms.py`
+7. `EXAMPLE USAGE/quantum_neuromorphic_demo.py`
+8. `TEST/test_quantum_processing.py`
+9. `REQUIREMENTS`
+10. `GITHUB ACTION  CI or CD/.github_workflows_CI-CD.yml`
+11. `FINAL DEPLOYMENT COMMANDS`
+12. `GITHUB REPOSITORY`
+13. `CODE OF CONDUCT`
+14. `REPOSITORY FINALIZATION-CONTRIBUTING.md`
