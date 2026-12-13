@@ -2,7 +2,7 @@ import pytest
 import sys
 import os
 
-sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'src'))
+sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'CORE  IMPLEMENTATION FILES', 'src'))
 
 from sg_quantum_neuromorphic.core.quantum_processing_unit import QuantumProcessingUnit
 
